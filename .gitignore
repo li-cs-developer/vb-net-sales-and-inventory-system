@@ -1,0 +1,27 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Crystal Reports backups
+Crystal Reports Backup Files/
+
+# Database files (never commit live DBs)
+*.mdf
+*.ldf
+*.ndf
+
+# Logs / caches
+*.log
+*.cache
+*.tlog
+
+# OS
+Thumbs.db
+.DS_Store
